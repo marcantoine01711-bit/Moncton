@@ -1,0 +1,188 @@
+geo_code,annee,code_duc,libelle_original,niveau,affaires_reelles,taux_100000,statut_affaires,table
+13709,2015,401,"Total Drug violations",aggregate,208,176.28,,35100178
+13709,2016,401,"Total Drug violations",aggregate,272,226.54,,35100178
+13709,2017,401,"Total Drug violations",aggregate,251,206.6,,35100178
+13709,2018,401,"Total Drug violations",aggregate,287,233.63,,35100178
+13709,2019,401,"Total Drug violations",aggregate,260,206.63,,35100178
+13709,2020,401,"Total Drug violations",aggregate,458,356.1,,35100178
+13709,2021,401,"Total Drug violations",aggregate,331,252.31,,35100178
+13709,2022,401,"Total Drug violations",aggregate,281,205.79,,35100178
+13709,2023,401,"Total Drug violations",aggregate,330,227.87,,35100178
+13709,2024,401,"Total Drug violations",aggregate,320,205.59,,35100178
+13709,2025,401,"Total Drug violations",aggregate,373,231.71,,35100178
+13709,2015,450,"Total Cannabis Act",distinct_law,,,..,35100178
+13709,2016,450,"Total Cannabis Act",distinct_law,,,..,35100178
+13709,2017,450,"Total Cannabis Act",distinct_law,,,..,35100178
+13709,2018,450,"Total Cannabis Act",distinct_law,4,3.26,,35100178
+13709,2019,450,"Total Cannabis Act",distinct_law,21,16.69,,35100178
+13709,2020,450,"Total Cannabis Act",distinct_law,49,38.1,,35100178
+13709,2021,450,"Total Cannabis Act",distinct_law,29,22.11,,35100178
+13709,2022,450,"Total Cannabis Act",distinct_law,18,13.18,,35100178
+13709,2023,450,"Total Cannabis Act",distinct_law,18,12.43,,35100178
+13709,2024,450,"Total Cannabis Act",distinct_law,7,4.5,,35100178
+13709,2025,450,"Total Cannabis Act",distinct_law,8,4.97,,35100178
+13709,2015,3430,"Disturb the peace",individual,857,726.31,,35100178
+13709,2016,3430,"Disturb the peace",individual,739,615.49,,35100178
+13709,2017,3430,"Disturb the peace",individual,1168,961.39,,35100178
+13709,2018,3430,"Disturb the peace",individual,1252,1019.19,,35100178
+13709,2019,3430,"Disturb the peace",individual,1751,1391.6,,35100178
+13709,2020,3430,"Disturb the peace",individual,1729,1344.32,,35100178
+13709,2021,3430,"Disturb the peace",individual,1579,1203.6,,35100178
+13709,2022,3430,"Disturb the peace",individual,1061,777.01,,35100178
+13709,2023,3430,"Disturb the peace",individual,921,635.97,,35100178
+13709,2024,3430,"Disturb the peace",individual,864,555.11,,35100178
+13709,2025,3430,"Disturb the peace",individual,1064,660.96,,35100178
+13709,2015,3490,"Trespass at night",individual,45,38.14,,35100178
+13709,2016,3490,"Trespass at night",individual,65,54.14,,35100178
+13709,2017,3490,"Trespass at night",individual,74,60.91,,35100178
+13709,2018,3490,"Trespass at night",individual,74,60.24,,35100178
+13709,2019,3490,"Trespass at night",individual,37,29.41,,35100178
+13709,2020,3490,"Trespass at night",individual,47,36.54,,35100178
+13709,2021,3490,"Trespass at night",individual,73,55.64,,35100178
+13709,2022,3490,"Trespass at night",individual,100,73.23,,35100178
+13709,2023,3490,"Trespass at night",individual,79,54.55,,35100178
+13709,2024,3490,"Trespass at night",individual,59,37.91,,35100178
+13709,2025,3490,"Trespass at night",individual,59,36.65,,35100178
+13709,2015,310,"Total weapons violations",aggregate,49,41.53,,35100178
+13709,2016,310,"Total weapons violations",aggregate,39,32.48,,35100178
+13709,2017,310,"Total weapons violations",aggregate,53,43.62,,35100178
+13709,2018,310,"Total weapons violations",aggregate,57,46.4,,35100178
+13709,2019,310,"Total weapons violations",aggregate,88,69.94,,35100178
+13709,2020,310,"Total weapons violations",aggregate,100,77.75,,35100178
+13709,2021,310,"Total weapons violations",aggregate,52,39.64,,35100178
+13709,2022,310,"Total weapons violations",aggregate,80,58.59,,35100178
+13709,2023,310,"Total weapons violations",aggregate,95,65.6,,35100178
+13709,2024,310,"Total weapons violations",aggregate,99,63.61,,35100178
+13709,2025,310,"Total weapons violations",aggregate,139,86.35,,35100178
+13709,2015,330,"Total administration of justice violations",aggregate,539,456.8,,35100178
+13709,2016,330,"Total administration of justice violations",aggregate,777,647.14,,35100178
+13709,2017,330,"Total administration of justice violations",aggregate,822,676.59,,35100178
+13709,2018,330,"Total administration of justice violations",aggregate,873,710.66,,35100178
+13709,2019,330,"Total administration of justice violations",aggregate,929,738.32,,35100178
+13709,2020,330,"Total administration of justice violations",aggregate,805,625.9,,35100178
+13709,2021,330,"Total administration of justice violations",aggregate,1240,945.19,,35100178
+13709,2022,330,"Total administration of justice violations",aggregate,972,711.83,,35100178
+13709,2023,330,"Total administration of justice violations",aggregate,892,615.94,,35100178
+13709,2024,330,"Total administration of justice violations",aggregate,969,622.57,,35100178
+13709,2025,330,"Total administration of justice violations",aggregate,859,533.61,,35100178
+13709,2015,3410,"Fail to comply with order",child_330,289,244.93,,35100178
+13709,2016,3410,"Fail to comply with order",child_330,480,399.78,,35100178
+13709,2017,3410,"Fail to comply with order",child_330,443,364.64,,35100178
+13709,2018,3410,"Fail to comply with order",child_330,503,409.47,,35100178
+13709,2019,3410,"Fail to comply with order",child_330,582,462.54,,35100178
+13709,2020,3410,"Fail to comply with order",child_330,481,373.98,,35100178
+13709,2021,3410,"Fail to comply with order",child_330,598,455.83,,35100178
+13709,2022,3410,"Fail to comply with order",child_330,481,352.25,,35100178
+13709,2023,3410,"Fail to comply with order",child_330,484,334.21,,35100178
+13709,2024,3410,"Fail to comply with order",child_330,487,312.89,,35100178
+13709,2025,3410,"Fail to comply with order",child_330,425,264.01,,35100178
+13709,2015,3520,"Breach of probation",child_330,223,188.99,,35100178
+13709,2016,3520,"Breach of probation",child_330,260,216.55,,35100178
+13709,2017,3520,"Breach of probation",child_330,330,271.63,,35100178
+13709,2018,3520,"Breach of probation",child_330,303,246.66,,35100178
+13709,2019,3520,"Breach of probation",child_330,252,200.28,,35100178
+13709,2020,3520,"Breach of probation",child_330,214,166.39,,35100178
+13709,2021,3520,"Breach of probation",child_330,160,121.96,,35100178
+13709,2022,3520,"Breach of probation",child_330,159,116.44,,35100178
+13709,2023,3520,"Breach of probation",child_330,166,114.63,,35100178
+13709,2024,3520,"Breach of probation",child_330,203,130.42,,35100178
+13709,2025,3520,"Breach of probation",child_330,230,142.88,,35100178
+13709,2015,1625,"Criminal harassment",individual,96,81.36,,35100178
+13709,2016,1625,"Criminal harassment",individual,66,54.97,,35100178
+13709,2017,1625,"Criminal harassment",individual,67,55.15,,35100178
+13709,2018,1625,"Criminal harassment",individual,78,63.5,,35100178
+13709,2019,1625,"Criminal harassment",individual,86,68.35,,35100178
+13709,2020,1625,"Criminal harassment",individual,113,87.86,,35100178
+13709,2021,1625,"Criminal harassment",individual,112,85.37,,35100178
+13709,2022,1625,"Criminal harassment",individual,109,79.82,,35100178
+13709,2023,1625,"Criminal harassment",individual,127,87.7,,35100178
+13709,2024,1625,"Criminal harassment",individual,133,85.45,,35100178
+13709,2025,1625,"Criminal harassment",individual,171,106.23,,35100178
+13709,2015,1626,"Indecent/Harassing communications",individual,65,55.09,,35100178
+13709,2016,1626,"Indecent/Harassing communications",individual,97,80.79,,35100178
+13709,2017,1626,"Indecent/Harassing communications",individual,66,54.33,,35100178
+13709,2018,1626,"Indecent/Harassing communications",individual,103,83.85,,35100178
+13709,2019,1626,"Indecent/Harassing communications",individual,125,99.34,,35100178
+13709,2020,1626,"Indecent/Harassing communications",individual,157,122.07,,35100178
+13709,2021,1626,"Indecent/Harassing communications",individual,208,158.55,,35100178
+13709,2022,1626,"Indecent/Harassing communications",individual,187,136.95,,35100178
+13709,2023,1626,"Indecent/Harassing communications",individual,170,117.39,,35100178
+13709,2024,1626,"Indecent/Harassing communications",individual,224,143.92,,35100178
+13709,2025,1626,"Indecent/Harassing communications",individual,244,151.57,,35100178
+13709,2015,3540,"Utter threats to property or animal",individual,39,33.05,,35100178
+13709,2016,3540,"Utter threats to property or animal",individual,29,24.15,,35100178
+13709,2017,3540,"Utter threats to property or animal",individual,39,32.1,,35100178
+13709,2018,3540,"Utter threats to property or animal",individual,46,37.45,,35100178
+13709,2019,3540,"Utter threats to property or animal",individual,65,51.66,,35100178
+13709,2020,3540,"Utter threats to property or animal",individual,47,36.54,,35100178
+13709,2021,3540,"Utter threats to property or animal",individual,57,43.45,,35100178
+13709,2022,3540,"Utter threats to property or animal",individual,53,38.81,,35100178
+13709,2023,3540,"Utter threats to property or animal",individual,65,44.88,,35100178
+13709,2024,3540,"Utter threats to property or animal",individual,53,34.05,,35100178
+13709,2025,3540,"Utter threats to property or animal",individual,59,36.65,,35100178
+13709,2015,4120,"Possession, cocaine",child_401,19,16.1,,35100178
+13709,2016,4120,"Possession, cocaine",child_401,24,19.99,,35100178
+13709,2017,4120,"Possession, cocaine",child_401,23,18.93,,35100178
+13709,2018,4120,"Possession, cocaine",child_401,30,24.42,,35100178
+13709,2019,4120,"Possession, cocaine",child_401,23,18.28,,35100178
+13709,2020,4120,"Possession, cocaine",child_401,26,20.22,,35100178
+13709,2021,4120,"Possession, cocaine",child_401,10,7.62,,35100178
+13709,2022,4120,"Possession, cocaine",child_401,11,8.06,,35100178
+13709,2023,4120,"Possession, cocaine",child_401,12,8.29,,35100178
+13709,2024,4120,"Possession, cocaine",child_401,32,20.56,,35100178
+13709,2025,4120,"Possession, cocaine",child_401,26,16.15,,35100178
+13709,2015,4150,"Methamphetamines (crystal meth), possession",child_401,15,12.71,,35100178
+13709,2016,4150,"Methamphetamines (crystal meth), possession",child_401,17,14.16,,35100178
+13709,2017,4150,"Methamphetamines (crystal meth), possession",child_401,33,27.16,,35100178
+13709,2018,4150,"Methamphetamines (crystal meth), possession",child_401,56,45.59,,35100178
+13709,2019,4150,"Methamphetamines (crystal meth), possession",child_401,52,41.33,,35100178
+13709,2020,4150,"Methamphetamines (crystal meth), possession",child_401,90,69.98,,35100178
+13709,2021,4150,"Methamphetamines (crystal meth), possession",child_401,48,36.59,,35100178
+13709,2022,4150,"Methamphetamines (crystal meth), possession",child_401,55,40.28,,35100178
+13709,2023,4150,"Methamphetamines (crystal meth), possession",child_401,108,74.58,,35100178
+13709,2024,4150,"Methamphetamines (crystal meth), possession",child_401,127,81.6,,35100178
+13709,2025,4150,"Methamphetamines (crystal meth), possession",child_401,110,68.33,,35100178
+13709,2015,4170,"Opioid (other than heroin), possession",child_401,0,0,,35100178
+13709,2016,4170,"Opioid (other than heroin), possession",child_401,,,..,35100178
+13709,2017,4170,"Opioid (other than heroin), possession",child_401,0,0,,35100178
+13709,2018,4170,"Opioid (other than heroin), possession",child_401,5,4.07,,35100178
+13709,2019,4170,"Opioid (other than heroin), possession",child_401,2,1.59,,35100178
+13709,2020,4170,"Opioid (other than heroin), possession",child_401,11,8.55,,35100178
+13709,2021,4170,"Opioid (other than heroin), possession",child_401,2,1.52,,35100178
+13709,2022,4170,"Opioid (other than heroin), possession",child_401,13,9.52,,35100178
+13709,2023,4170,"Opioid (other than heroin), possession",child_401,23,15.88,,35100178
+13709,2024,4170,"Opioid (other than heroin), possession",child_401,21,13.49,,35100178
+13709,2025,4170,"Opioid (other than heroin), possession",child_401,31,19.26,,35100178
+13709,2015,4220,"Cocaine, trafficking",child_401,18,15.26,,35100178
+13709,2016,4220,"Cocaine, trafficking",child_401,35,29.15,,35100178
+13709,2017,4220,"Cocaine, trafficking",child_401,17,13.99,,35100178
+13709,2018,4220,"Cocaine, trafficking",child_401,14,11.4,,35100178
+13709,2019,4220,"Cocaine, trafficking",child_401,26,20.66,,35100178
+13709,2020,4220,"Cocaine, trafficking",child_401,62,48.21,,35100178
+13709,2021,4220,"Cocaine, trafficking",child_401,51,38.87,,35100178
+13709,2022,4220,"Cocaine, trafficking",child_401,42,30.76,,35100178
+13709,2023,4220,"Cocaine, trafficking",child_401,40,27.62,,35100178
+13709,2024,4220,"Cocaine, trafficking",child_401,34,21.84,,35100178
+13709,2025,4220,"Cocaine, trafficking",child_401,42,26.09,,35100178
+13709,2015,4250,"Methamphetamines (crystal meth), trafficking",child_401,3,2.54,,35100178
+13709,2016,4250,"Methamphetamines (crystal meth), trafficking",child_401,2,1.67,,35100178
+13709,2017,4250,"Methamphetamines (crystal meth), trafficking",child_401,4,3.29,,35100178
+13709,2018,4250,"Methamphetamines (crystal meth), trafficking",child_401,11,8.95,,35100178
+13709,2019,4250,"Methamphetamines (crystal meth), trafficking",child_401,25,19.87,,35100178
+13709,2020,4250,"Methamphetamines (crystal meth), trafficking",child_401,95,73.86,,35100178
+13709,2021,4250,"Methamphetamines (crystal meth), trafficking",child_401,81,61.74,,35100178
+13709,2022,4250,"Methamphetamines (crystal meth), trafficking",child_401,55,40.28,,35100178
+13709,2023,4250,"Methamphetamines (crystal meth), trafficking",child_401,35,24.17,,35100178
+13709,2024,4250,"Methamphetamines (crystal meth), trafficking",child_401,34,21.84,,35100178
+13709,2025,4250,"Methamphetamines (crystal meth), trafficking",child_401,46,28.58,,35100178
+13709,2015,4270,"Opioid (other than heroin), trafficking",child_401,0,0,,35100178
+13709,2016,4270,"Opioid (other than heroin), trafficking",child_401,,,..,35100178
+13709,2017,4270,"Opioid (other than heroin), trafficking",child_401,0,0,,35100178
+13709,2018,4270,"Opioid (other than heroin), trafficking",child_401,0,0,,35100178
+13709,2019,4270,"Opioid (other than heroin), trafficking",child_401,0,0,,35100178
+13709,2020,4270,"Opioid (other than heroin), trafficking",child_401,3,2.33,,35100178
+13709,2021,4270,"Opioid (other than heroin), trafficking",child_401,9,6.86,,35100178
+13709,2022,4270,"Opioid (other than heroin), trafficking",child_401,10,7.32,,35100178
+13709,2023,4270,"Opioid (other than heroin), trafficking",child_401,12,8.29,,35100178
+13709,2024,4270,"Opioid (other than heroin), trafficking",child_401,12,7.71,,35100178
+13709,2025,4270,"Opioid (other than heroin), trafficking",child_401,30,18.64,,35100178
