@@ -27,3 +27,6 @@ Conserver séparément la municipalité de Moncton, la zone policière de Codiac
 Aucune donnée nominative, microdonnée policière confidentielle, localisation précise de personnes vulnérables ou information non publique ne doit être déposée dans ce dépôt public. Les données publiques ne démontrent pas que les personnes en situation d'itinérance commettent les crimes observés. Les appels de service ne sont pas des personnes ni des affaires criminelles uniques.
 
 Voir [registre des sources](docs/sources.csv) et [journal de validation](docs/validation_initiale.md).
+
+## Mise à jour V01 (7 décembre 2026)
+Périmètre : [données publiques uniquement](docs/perimetre_projet.md). Les séries CHR, PiT et l'archive des crimes contre les biens sont disponibles. Les résultats descriptifs calculés sont dans `results/variations_descriptives_v01.csv`. Le calcul a été exécuté sur les CSV GitHub ; le script R équivalent n'a pas été exécuté ici. Pour reproduire les résultats publics sans téléchargement StatCan, lancer `source("scripts/02_validation_public.R")` puis `source("scripts/03_traitement_descriptif.R")`. Les archives StatCan restent à importer. Les tables logement 34-10-0133-01 et 34-10-0127-01 sont identifiées ; attention aux différences de périmètre et de parc locatif.
