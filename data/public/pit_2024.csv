@@ -1,0 +1,19 @@
+date,territoire,indicateur,valeur,unite,population_reference,source_id
+2024-11-20,Communaute Moncton,personnes_recensees,518,personnes,enumeration,HDC_PIT24
+2024-11-20,Communaute Moncton,questionnaires,348,questionnaires,sondage,HDC_PIT24
+2024-11-20,Communaute Moncton,personnes_recensees,507,personnes,enumeration,VILLE_SOC
+2024-11-20,Communaute Moncton,refuge,56,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,sans_abri_espace_public,14,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,campement,12,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,chez_autrui,3,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,hebergement_transition,13,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,lieu_incertain,3,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,180_jours_ou_plus,72,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,antecedent_placement,28,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,premiere_itinerance_moins_18_ans,21,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,probleme_consommation_substances,66,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,probleme_sante_mentale,65,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,interaction_police_12_mois,54,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,incarceration_12_mois,30,pourcent,repondants,HDC_PIT24
+2024-11-20,Communaute Moncton,besoin_services_sante_mentale,51,pourcent,denominateur_a_confirmer,VILLE_SOC
+2024-11-20,Communaute Moncton,besoin_services_dependance,43,pourcent,denominateur_a_confirmer,VILLE_SOC
