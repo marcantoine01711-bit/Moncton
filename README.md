@@ -19,7 +19,7 @@ install.packages("data.table")
 source("scripts/01_acquisition_statcan.R")
 source("scripts/02_validation_public.R")
 ```
-Les scripts d'acquisition nécessitent une connexion internet. Les extraits ne sont pas encore téléchargés ni validés sur leur contenu intégral au 7 décembre 2026.
+Les scripts d'acquisition nécessitent une connexion internet. Les six archives ont été fournies et traitées en V02; consulter le statut le plus récent ci-dessous.
 
 ## Périmètres
 Conserver séparément la municipalité de Moncton, la zone policière de Codiac (Moncton, Dieppe et Riverview), la RMR policière et la communauté de dénombrement de l'itinérance. Comparateurs initiaux : Saint John et Fredericton. Ne pas joindre les séries comme si ces territoires étaient identiques.
@@ -29,7 +29,7 @@ Aucune donnée nominative, microdonnée policière confidentielle, localisation 
 Voir [registre des sources](docs/sources.csv) et [journal de validation](docs/validation_initiale.md).
 
 ## Mise à jour V01 (7 décembre 2026)
-Périmètre : [données publiques uniquement](docs/perimetre_projet.md). Les séries CHR, PiT et l'archive des crimes contre les biens sont disponibles. Les résultats descriptifs calculés sont dans `results/variations_descriptives_v01.csv`. Le calcul a été exécuté sur les CSV GitHub ; le script R équivalent n'a pas été exécuté ici. Pour reproduire les résultats publics sans téléchargement StatCan, lancer `source("scripts/02_validation_public.R")` puis `source("scripts/03_traitement_descriptif.R")`. Les archives StatCan restent à importer. Les tables logement 34-10-0133-01 et 34-10-0127-01 sont identifiées ; attention aux différences de périmètre et de parc locatif.
+Périmètre : [données publiques uniquement](docs/perimetre_projet.md). Les séries CHR, PiT et l'archive des crimes contre les biens sont disponibles. Les résultats descriptifs calculés sont dans `results/variations_descriptives_v01.csv`. Le calcul a été exécuté sur les CSV GitHub ; le script R équivalent n'a pas été exécuté ici. Pour reproduire les résultats publics sans téléchargement StatCan, lancer `source("scripts/02_validation_public.R")` puis `source("scripts/03_traitement_descriptif.R")`. Les archives StatCan étaient encore à importer à ce stade; elles ont depuis été traitées en V02. Les tables logement 34-10-0133-01 et 34-10-0127-01 sont identifiées ; attention aux différences de périmètre et de parc locatif.
 
 ## V02 — archives StatCan traitées (7 décembre 2026)
 Les six archives ont été fournies et traitées : 940 814 lignes dans les extraits complets. Les séries de travail synthétiques validées sont `data/public/statcan_criminalite_2015_2025.csv`, `data/public/statcan_codiac_biens_detail_2015_2025.csv` et `data/public/statcan_logement_2015_2025.csv`. Utiliser ces fichiers en priorité plutôt que les anciennes transcriptions municipales. Documentation : `docs/statcan_validation_v02.md`, `docs/statcan_QA_extraction.csv`, `docs/statcan_provenance.csv`. Les extraits complets et métadonnées ont été fournis dans une archive distincte, hors GitHub. Les séries mensuelles APRC et HIFIS restent à compléter si elles sont publiquement accessibles.
@@ -42,3 +42,6 @@ Voir [le portrait préliminaire](rapport/portrait_preliminaire_V03.md), [la mét
 
 ## V05 — santé et perceptions
 12 indicateurs urgences, 20 trimestres naloxone (province), 5 indicateurs historiques de sécurité, 8 lignes municipales provisoires de décembre 2024. Voir `data/public/V05_*.csv`, [sources V05](docs/V05_sources.csv) et [méthode V05](docs/V05_methode.md). Les données sanitaires provinciales ne sont pas des données de Moncton. Aucun sondage récent représentatif des résidents ni série mensuelle municipale complète acquis. Le noyau annuel suffit pour rédiger le rapport; les compléments ne doivent pas bloquer la rédaction.
+
+## V06 — première rédaction intégrée
+[Rapport V06](rapport/rapport_V06.md) : neuf sections, 11 figures SVG reproductibles et revue ciblée. Générateur : `node scripts/06_figures_V06.cjs` (Node.js >= 18). Les figures ont été calculées directement dans l'environnement JavaScript à partir des fichiers GitHub, mais leur rendu graphique complet et l'exécution locale Node restent à contrôler. Le rapport est un document de travail avant diffusion; il n'est pas une publication institutionnelle. Les données mensuelles municipales incomplètes ne bloquent pas la rédaction.
