@@ -17,3 +17,6 @@ Le téléchargement des archives StatCan n'a pas été possible dans l'environne
 3. HIFIS : obtenir un export mensuel agrégé, les définitions, dates de révision et territoire couvert. Distinguer stock actif, nouveaux cas, sorties et retours.
 4. SCHL : séries de loyers, logements et taux d'inoccupation; population par territoire cohérent.
 5. Demander données d'appels et crimes géolocalisées agrégées, sans publier d'informations individuelles.
+
+## Événements opérationnels GRC (ajout)
+Les rapports annuels 2023–2025 publient les totaux de Codiac et les dix catégories les plus fréquentes de chaque année. Les catégories absentes du top 10 sont inconnues, jamais zéro. Les totaux comprennent des événements criminels et non criminels. La GRC signale une rupture méthodologique avec les rapports antérieurs à 2023. Les libellés harmonisés de ce fichier sont provisoires et doivent être revus avant toute comparaison. Contrôle arithmétique : chaque somme des dix catégories est inférieure au total annuel. Les événements ne sont pas des personnes uniques et les données ne doivent pas être assimilées aux affaires DUC.
