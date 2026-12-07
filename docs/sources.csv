@@ -14,3 +14,10 @@ SCHL,SCHL,Marché locatif,Moncton,periode_a_verifier,annuelle,https://www.cmhc-s
 GRC_2023,GRC Nouveau-Brunswick,Rapport annuel tableau 3,Codiac,2023,annuelle,https://www.rcmp.ca/en/nb/corporate-information/publications-and-manuals/new-brunswick-annual-report-2023,transcrit
 GRC_2024,GRC Nouveau-Brunswick,Rapport annuel tableau 3,Codiac,2024,annuelle,https://www.rcmp.ca/en/nb/corporate-information/publications-and-manuals/new-brunswick-annual-report-2024,transcrit
 GRC_2025,GRC Nouveau-Brunswick,Rapport annuel tableau 3,Codiac,2025,annuelle,https://www.rcmp.ca/en/nb/corporate-information/publications-and-manuals/new-brunswick-annual-report-2025,transcrit
+HDC_CHR25,Human Development Council,Community Homelessness Report 2024-25,Communaute Moncton,2020-2025,mars et exercice financier,https://sjhdc.ca/wp-content/uploads/2025/10/Final-CHR-2024-25-Moncton-NB.pdf,transcrit_verifie_visuellement
+HDC_PIT21,Human Development Council,PiT Moncton,Communaute Moncton,2021,ponctuelle,https://sjhdc.ca/wp-content/uploads/2023/03/PiT-Count-Infographic-Moncton-2021.pdf,transcrit_verifie_visuellement
+HDC_PIT23,Human Development Council,PiT Moncton,Communaute Moncton,2023,ponctuelle,https://sjhdc.ca/wp-content/uploads/2023/12/PiT-23-Moncton-1.pdf,transcrit_verifie_visuellement
+VILLE_BESOINS23,Ville de Moncton,Social Needs Assessment p.67,RMR policiere Moncton,2016-2022,annuelle,https://www5.moncton.ca/docs/social-needs-assessment.pdf,transcription_texte_a_verifier_visuellement
+SCHL_LOYER,Statistique Canada et SCHL,34-10-0133-01,RMR et subdivisions,2015-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301,import_a_executer
+SCHL_VAC6,Statistique Canada et SCHL,34-10-0127-01,RMR et parties de RMR,2015-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410012701,import_a_executer
+GNB_CRIME,Gouvernement du Nouveau-Brunswick,Tableau de bord criminalite,Services policiers,2020-2024 et 2026,annuelle et mensuelle,https://www.gnb.ca/fr/sujet/lois-securite/securite-communautaire/tableau-de-bord-sur-la-criminalite.html,export_a_verifier
