@@ -39,3 +39,6 @@ Voir [le portrait préliminaire](rapport/portrait_preliminaire_V03.md), [la mét
 
 ## V04 — sécurité publique et données municipales
 187 observations DUC complémentaires (17 catégories), 68 comparaisons, ressources policières et inventaire de 12 rapports mensuels repérés. Voir [méthode V04](docs/V04_methode.md). Les données mensuelles chiffrées demeurent non acquises; les comptes rendus de Riverview confirment seulement leur existence. Le contrôle Python `scripts/05_securite_V04.py` permet de vérifier les valeurs publiées contre l'extrait V02; l'extraction et les contrôles de clés ont été exécutés en Python, mais ce script de vérification séparé n'a pas été exécuté ici.
+
+## V05 — santé et perceptions
+12 indicateurs urgences, 20 trimestres naloxone (province), 5 indicateurs historiques de sécurité, 8 lignes municipales provisoires de décembre 2024. Voir `data/public/V05_*.csv`, [sources V05](docs/V05_sources.csv) et [méthode V05](docs/V05_methode.md). Les données sanitaires provinciales ne sont pas des données de Moncton. Aucun sondage récent représentatif des résidents ni série mensuelle municipale complète acquis. Le noyau annuel suffit pour rédiger le rapport; les compléments ne doivent pas bloquer la rédaction.
