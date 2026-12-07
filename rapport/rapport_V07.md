@@ -90,7 +90,7 @@ La population de référence de Codiac augmente d'environ 36,4 % entre 2015 et 2
 | Saint John | 3 645 | +3,8 % |
 | Nouveau-Brunswick | 3 300 | −0,8 % |
 
-Le taux de Codiac excède celui de Fredericton d'environ 21,7 % et celui de Saint John de 33,3 % en 2025. Il dépasse le taux provincial de 47,2 %. Les trois services urbains enregistrent une remontée en 2025; le taux provincial diminue. Le constat d'un taux élevé à Codiac est également observable à l'échelle des RMR policières: Moncton (4 320), Fredericton (3 260), Saint John (2 546). Il faut toutefois tenir compte des différences de composition territoriale et des changements de systèmes d'enregistrement, notamment les réserves concernant Saint John en 2024–2025.
+Le taux de Codiac excède celui de Fredericton d'environ 21,7 % et celui de Saint John de 33,3 % en 2025. Il dépasse le taux provincial de 47,2 %. Les trois services urbains enregistrent une remontée en 2025; le taux provincial diminue. Le constat d'un taux élevé à Codiac est également observable à l'échelle des RMR policières: Moncton (4 320), Fredericton (3 260), Saint John (2 546). Sur dix ans, la RMR de Moncton présente une variation de +0,7 % du taux, contre −3,5 % pour Codiac; depuis 2019, les variations sont respectivement −18,5 % et −20,4 %. Le constat d'un recul depuis 2019 est donc robuste à ces deux périmètres, contrairement au signe de la variation décennale. Il faut toutefois tenir compte des différences de composition territoriale et des changements de systèmes d'enregistrement, notamment les réserves concernant Saint John en 2024–2025.
 
 ### 4.4 Composition des infractions
 
@@ -130,7 +130,7 @@ La variation du ratio agrégé dépend de la part de chaque catégorie d'infract
 | 2021–2025 | +0,49 | +0,80 | −0,31 |
 | 2024–2025 | −0,05 | +0,18 | −0,24 |
 
-![Décomposition du classement](figures_V07/12_decomposition.svg)
+![Figure 6 — Décomposition du classement](figures_V07/12_decomposition.svg)
 
 La modification du poids relatif des catégories tend à soutenir le ratio global entre 2019 et 2025. Le recul est associé, au sens comptable, à la baisse des ratios au sein des catégories, en particulier les vols de 5 000 $ ou moins et les fraudes. La composition seule ne rend donc pas compte du recul. Cette décomposition ne contrôle ni les caractéristiques individuelles des affaires ni les pratiques d'enregistrement et ne démontre pas un effet des ressources policières. La rupture DUC de 2018 impose une réserve supplémentaire pour la comparaison décennale. Les résultats détaillés figurent dans [le tableau de décomposition](../results/V07_decomposition_classement_detail.csv).
 
@@ -138,17 +138,17 @@ Le budget des services policiers de Codiac passe de 32,1 M$ en 2020 à 61,7 M$ e
 
 ## 6. Itinérance et conditions résidentielles
 
-![Figure 6 — Itinérance recensée](figures_V07/05_itinerance.svg)
+![Figure 7 — Itinérance recensée](figures_V07/05_itinerance.svg)
 
 Le HDC recense 768 personnes ayant connu au moins un jour d'itinérance en mars 2025, contre 280 en mars 2021. L'itinérance chronique passe de 155 à 509 personnes. En mars 2025, elle représente 66,3 % des personnes recensées. Sur l'exercice 2024–2025, le HDC recense 1 461 personnes, contre 702 en 2021–2022. Les fenêtres d'observation mensuelles et annuelles sont distinctes. Le HDC retient mars 2024 comme référence. De mars 2024 à mars 2025, les décomptes augmentent de 33,6 % et ceux de l'itinérance chronique de 64,2 %. Le rapport communautaire explique que l'élargissement des points d'accès et l'amélioration de la saisie ont permis de repérer des personnes auparavant peu visibles dans le système. En mars 2025, environ 65 % des personnes recensées ont connu au moins une journée d'itinérance cachée ou sans abri, contre 32 % en mars 2024. Ces deux situations sont regroupées par le HDC; le chiffre ne mesure pas la seule présence dans la rue. L'ampleur de la hausse imputable aux changements de collecte reste inconnue. La série mesure les personnes identifiées par les services et ne constitue pas un dénombrement exhaustif.
 
 Le dénombrement ponctuel de 2025 fournit une autre perspective. Dans la communauté de Moncton, 494 personnes sont recensées, dont 238 sans abri, 249 en refuge et 7 en hébergement transitoire. Les dénombrements comparables de cette édition totalisent 178 personnes à Fredericton et 225 à Saint John [8]. La population, la couverture et les modalités locales de dénombrement influencent ces comparaisons. Le chiffre de 494 n'est pas une mesure du nombre de personnes recensées sur l'ensemble de mars 2025. On ne calcule pas de variation entre le PiT et le CHR.
 
-![Figure 7 — Loyer](figures/06_loyer.svg)
+![Figure 8 — Loyer](figures/06_loyer.svg)
 
 Le loyer moyen des appartements de deux chambres dans les immeubles de six logements et plus atteint 1 484 $ en 2025, contre 768 $ en 2015 (+93,2 % en dollars courants). La progression est de 39,6 % depuis 2021. Il s'agit du loyer moyen du parc étudié, non du prix des seuls logements nouvellement disponibles. Sans séries de revenus et de loyers abordables cohérentes, il n'est pas possible de mesurer la variation de l'accessibilité financière par un ratio de revenu.
 
-![Figure 8 — Inoccupation](figures/07_inoccupation.svg)
+![Figure 9 — Inoccupation](figures/07_inoccupation.svg)
 
 Le taux d'inoccupation des immeubles d'appartements de six logements et plus de financement privé remonte à 3,7 % en 2025 après un creux de 1 % en 2023. Une amélioration de la disponibilité agrégée n'implique pas une amélioration équivalente de l'accès au logement des ménages à faible revenu.
 
@@ -156,7 +156,7 @@ Le taux d'inoccupation des immeubles d'appartements de six logements et plus de 
 
 ### 7.1 Appels et interventions
 
-![Figure 9 — Appels communautaires](figures/10_appels.svg)
+![Figure 10 — Appels communautaires](figures/10_appels.svg)
 
 Les appels municipaux concernant les campements passent de 1 267 en 2024 à 1 054 en 2025 (−16,8 %); ceux relatifs aux enjeux sociaux de 2 266 à 1 216 (−46,3 %). Les appels concernant les seringues diminuent de 3,4 %. À l'inverse, les appels liés aux paniers d'achat augmentent de 21,8 %. Les catégories mesurent l'activité des services et dépendent des pratiques de signalement et de classement. On ne peut pas en déduire la fréquence réelle des situations dans les espaces publics.
 
@@ -164,7 +164,7 @@ Les événements opérationnels de la GRC de Codiac passent de 43 893 en 2023 à
 
 ### 7.2 Troubles de la paix et drogues
 
-![Figure 10 — Troubles de la paix](figures/11_troubles.svg)
+![Figure 11 — Troubles de la paix](figures/11_troubles.svg)
 
 Les affaires de troubles de la paix augmentent de 864 à 1 064 en 2025 (+23,1 % en volume). Elles restent inférieures au sommet de 1 751 en 2019. Le taux est de 661 pour 100 000 habitants en 2025 contre 726 en 2015. L'indicateur ne permet pas d'identifier le lieu de commission ou le statut résidentiel des personnes impliquées.
 
@@ -172,11 +172,11 @@ Les infractions de possession de méthamphétamine passent de 48 en 2021 à 110 
 
 ### 7.3 Sentiment de sécurité
 
-Le profil des villes sûres de Statistique Canada donne un point de référence historique: en 2014, 57 % des répondants de la RMR de Moncton se déclarent très en sécurité en marchant seuls après la tombée de la nuit et 49 % très satisfaits de leur sécurité face à la criminalité [9]. Les enquêtes et consultations locales plus récentes repérées ne fournissent pas, dans les documents acquis, une estimation récente et comparable pour l'ensemble des résidents. Les consultations et témoignages de commerçants éclairent les préoccupations, mais leur portée statistique reste indéterminée. Le rapport ne chiffre donc pas une évolution du sentiment de sécurité depuis 2014.
+Le profil des villes sûres de Statistique Canada donne un point de référence historique: en 2014, 57 % des répondants de la RMR de Moncton se déclarent très en sécurité en marchant seuls après la tombée de la nuit et 49 % très satisfaits de leur sécurité face à la criminalité [9]. Le sentiment de grande sécurité la nuit différait selon le sexe : 46 % des femmes contre 65 % des hommes. Ces chiffres historiques indiquent que le sentiment de sécurité n'est pas uniforme au sein de la population; ils ne permettent pas de mesurer les écarts actuels. Les enquêtes et consultations locales plus récentes repérées ne fournissent pas, dans les documents acquis, une estimation récente et comparable pour l'ensemble des résidents. Les consultations et témoignages de commerçants éclairent les préoccupations, mais leur portée statistique reste indéterminée. Le rapport ne chiffre donc pas une évolution du sentiment de sécurité depuis 2014.
 
 ## 8. Discussion
 
-![Figure 11 — Tendances concomitantes](figures_V07/08_tendances.svg)
+![Figure 12 — Tendances concomitantes](figures_V07/08_tendances.svg)
 
 ### 8.1 Plusieurs tendances coexistent
 
@@ -204,7 +204,7 @@ La progression de l'itinérance recensée, la hausse des loyers et les besoins d
 
 1. Sampson, R. J., et Raudenbush, S. W. (2004). Seeing disorder: Neighborhood stigma and the social construction of “broken windows”. *Social Psychology Quarterly, 67*(4), 319–342. https://doi.org/10.1177/019027250406700401
 2. Cotter, A. (2021). La victimisation criminelle au Canada, 2019. *Juristat*, Statistique Canada. https://www150.statcan.gc.ca/n1/pub/85-002-x/2021001/article/00014-fra.htm
-3. Kouyoumdjian, F. G., Wang, R., Mejia-Lancheros, C., Owusu-Bempah, A., Nisenbaum, R., O'Campo, P., Stergiopoulos, V., et Hwang, S. W. (2019). Interactions between police and persons who experience homelessness and mental illness in Toronto, Canada: Findings from a prospective study. *Canadian Journal of Psychiatry*. https://pmc.ncbi.nlm.nih.gov/articles/PMC6783665/
+3. Kouyoumdjian, F. G., Wang, R., Mejia-Lancheros, C., Owusu-Bempah, A., Nisenbaum, R., O'Campo, P., Stergiopoulos, V., et Hwang, S. W. (2019). Interactions between police and persons who experience homelessness and mental illness in Toronto, Canada: Findings from a prospective study. *Canadian Journal of Psychiatry, 64*(10), 718–725. https://doi.org/10.1177/0706743719861386
 4. Brooks, A. (2025). Homelessness in Moncton: Understanding the contributing factors. *Journal of New Brunswick Studies, 17*(1), 55–72. https://journals.lib.unb.ca/index.php/JNBS/article/view/35791
 5. Lamboley, M., Rivest, M.-P., et Chadillon-Farinacci, V. (2025). Les enjeux d'accès aux terrains criminologiques au Nouveau-Brunswick : le cas de deux projets en milieu (semi) rural. *Criminologie, Forensique et Sécurité, 3*(2). https://doi.org/10.26034/la.cfs.2025.6015
 6. Statistique Canada, tableaux [35-10-0178-01](https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3510017801), [35-10-0177-01](https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3510017701), [35-10-0186-01](https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3510018601), [35-10-0026-01](https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3510002601), [34-10-0133-01](https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410013301), [34-10-0127-01](https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3410012701).
@@ -219,4 +219,4 @@ La progression de l'itinérance recensée, la hausse des loyers et les besoins d
 
 ## Reproductibilité
 
-Les résultats statistiques utilisés figurent dans les tableaux V03, V04 et V05 du répertoire results. Les figures sont produites directement à partir des CSV du dépôt par `node scripts/06_figures_V06.cjs`. La provenance des données graphiques figure dans [V06_provenance_figures.csv](../docs/V06_provenance_figures.csv). Voir [méthode V03](../docs/V03_methode.md), [V04](../docs/V04_methode.md) et [V05](../docs/V05_methode.md). La V07 ajoute une décomposition du classement, un audit critique et des figures révisées. La vérification du rendu dans le support de diffusion final reste à effectuer.
+Les résultats statistiques utilisés figurent dans les tableaux V03, V04 et V05 du répertoire results. Les figures initiales sont produites à partir des CSV du dépôt par `node scripts/06_figures_V06.cjs`; les figures V07 sont générées par `node scripts/07_figures_V07.cjs` à partir de ces figures et du tableau de décomposition. La décomposition est reproductible par `python scripts/07_decomposition_classement.py`. La provenance des données graphiques figure dans [V06_provenance_figures.csv](../docs/V06_provenance_figures.csv). Voir [méthode V03](../docs/V03_methode.md), [V04](../docs/V04_methode.md) et [V05](../docs/V05_methode.md). La V07 ajoute une décomposition du classement, un audit critique et des figures révisées. La vérification du rendu dans le support de diffusion final reste à effectuer.
