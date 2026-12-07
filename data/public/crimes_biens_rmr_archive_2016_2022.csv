@@ -1,0 +1,8 @@
+annee,territoire,type_territoire,indicateur,valeur,unite,source_id,statut
+2016,Moncton,RMR_policiere,crimes_contre_biens,3576.70,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
+2017,Moncton,RMR_policiere,crimes_contre_biens,4380.88,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
+2018,Moncton,RMR_policiere,crimes_contre_biens,5016.50,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
+2019,Moncton,RMR_policiere,crimes_contre_biens,5291.72,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
+2020,Moncton,RMR_policiere,crimes_contre_biens,4915.53,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
+2021,Moncton,RMR_policiere,crimes_contre_biens,5394.47,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
+2022,Moncton,RMR_policiere,crimes_contre_biens,4789.48,taux_100000,VILLE_BESOINS23,provisoire_capture_indisponible
