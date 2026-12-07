@@ -1,0 +1,5 @@
+annee,territoire,type_territoire,igc,variation_igc_pct,taux_criminalite_100000,variation_taux_pct,source_id
+2025,Moncton,RMR_policiere,105.6,11,7561,6,SC_2025
+2025,Saint John,RMR_policiere,70.0,20,4556,3,SC_2025
+2025,Fredericton,RMR_policiere,80.5,7,5734,6,SC_2025
+2025,Canada,pays,75.0,-5,5585,-2,SC_2025
