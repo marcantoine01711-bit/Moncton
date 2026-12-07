@@ -1,0 +1,13 @@
+exercice,territoire,indicateur,valeur,unite,source_id
+2023-2024,NB,part_visites_sante_mentale_dependances,4.9,pct,CSNB_006
+2023-2024,NB,retours_7_jours_sante_mentale_dependances,14.2,pct,CSNB_004
+2023-2024,Zone 1,part_visites_sante_mentale_dependances,4.8,pct,CSNB_006
+2023-2024,Zone 1,retours_7_jours_sante_mentale_dependances,14.4,pct,CSNB_004
+2023-2024,Zone 1 Horizon,part_visites_sante_mentale_dependances,5.6,pct,CSNB_006
+2023-2024,Zone 1 Horizon,retours_7_jours_sante_mentale_dependances,22.4,pct,CSNB_004
+2023-2024,Zone 1 Vitalite,part_visites_sante_mentale_dependances,4.3,pct,CSNB_006
+2023-2024,Zone 1 Vitalite,retours_7_jours_sante_mentale_dependances,6.3,pct,CSNB_004
+2023-2024,Zone 2,part_visites_sante_mentale_dependances,4.1,pct,CSNB_006
+2023-2024,Zone 2,retours_7_jours_sante_mentale_dependances,23.2,pct,CSNB_004
+2023-2024,Zone 3,part_visites_sante_mentale_dependances,4.8,pct,CSNB_006
+2023-2024,Zone 3,retours_7_jours_sante_mentale_dependances,25.1,pct,CSNB_004
