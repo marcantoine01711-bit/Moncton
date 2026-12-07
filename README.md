@@ -36,3 +36,6 @@ Les six archives ont été fournies et traitées : 940 814 lignes dans les extra
 
 ## V03 — analyses approfondies
 Voir [le portrait préliminaire](rapport/portrait_preliminaire_V03.md), [la méthode](docs/V03_methode.md) et les tableaux `results/V03_*.csv`. Les cinq tableaux analytiques ont été calculés et contrôlés; la gravité non violente et les classements par infraction ont été extraits des fichiers V02. Reproduction R : `source("scripts/04_analyse_V03.R")` (script non exécuté en R dans l'environnement actuel). Pour vérifier les chiffres publiés de gravité et classement sur les extraits originaux, définir `MONCTON_EXTRACT_DIR` avant l'exécution. Les résultats sont descriptifs et portent sur des périmètres différents.
+
+## V04 — sécurité publique et données municipales
+187 observations DUC complémentaires (17 catégories), 68 comparaisons, ressources policières et inventaire de 12 rapports mensuels repérés. Voir [méthode V04](docs/V04_methode.md). Les données mensuelles chiffrées demeurent non acquises; les comptes rendus de Riverview confirment seulement leur existence. Le contrôle Python `scripts/05_securite_V04.py` permet de vérifier les valeurs publiées contre l'extrait V02; l'extraction et les contrôles de clés ont été exécutés en Python, mais ce script de vérification séparé n'a pas été exécuté ici.
