@@ -1,0 +1,11 @@
+source_id,organisme,contenu,perimetre,periode,url,statut
+CSNB_006,Conseil de la santé du NB,Visites urgences santé mentale et dépendances,zones sanitaires,2023-2024,https://nbhc.ca/indicators/rha-nb-006,HTML vérifié
+CSNB_004,Conseil de la santé du NB,Retours urgences dans les 7 jours,zones sanitaires,2023-2024,https://nbhc.ca/indicators/rha-nb-004,HTML vérifié
+GNB_SUB25Q4,Ministère Santé NB,Substance Related Harms Q4 2025,province,2021-2025,https://www.gnb.ca/content/dam/GNB3/org/h-s/doc/new-brunswick-substance-surveillance-report-2025-q4.pdf,figure 1 p8 vérifiée sur image
+GNB_SUB26Q1,Ministère Santé NB,Substance Related Harms Q1 2026,province,2026,https://www.gnb.ca/content/dam/GNB3/org/h-s/doc/new-brunswick-substance-surveillance-report-2026-q1.pdf,repéré non extrait
+SC_SAFE20,Statistique Canada,Profil villes sûres Moncton,RMR,2014,https://www150.statcan.gc.ca/n1/pub/85-002-x/2020001/article/00001/moncton-eng.htm,HTML vérifié
+LIAISON26,Liaison Strategies,Perception nationale de la sécurité,Canada,2026,https://www.liaison.ca/polls/safe-and-unsafe-cities-quebec-city-best-on-net-safety-winnipeg-worst,HTML vérifié
+APRC_DEC24,GRC Codiac,Occurrences décembre 2024,municipalités,2024-12,https://townofriverview-pub.escribemeetings.com/filestream.ashx?DocumentId=20333,texte anglais et français concordant; image inaccessible
+DMCI21,Downtown Moncton Centre-ville Inc.,Joint Action Report,centre-ville,2021,https://downtownmoncton.com/featured/report-on-homelessness-and-security/,repéré
+VILLE_PLAN22,Ville Moncton,Public and Downtown Security Action Plan,municipalité,2022,https://www.moncton.ca/en/my-govt-work/public-safety,HTML vérifié
+DMCI_COUT22,Global News rapportant DMCI,Coûts supplémentaires sécurité 21 entreprises,Moncton,2022,https://globalnews.ca/news/9321593/tiger-team-visit-disconnect-stakeholders-homelessness-moncton/,source secondaire; enquête originale non acquise
