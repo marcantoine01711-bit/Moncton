@@ -45,3 +45,6 @@ Voir [le portrait préliminaire](rapport/portrait_preliminaire_V03.md), [la mét
 
 ## V06 — première rédaction intégrée
 [Rapport V06](rapport/rapport_V06.md) : neuf sections, 11 figures SVG reproductibles et revue ciblée. Générateur : `node scripts/06_figures_V06.cjs` (Node.js >= 18). Les figures ont été calculées directement dans l'environnement JavaScript à partir des fichiers GitHub, mais leur rendu graphique complet et l'exécution locale Node restent à contrôler. Le rapport est un document de travail avant diffusion; il n'est pas une publication institutionnelle. Les données mensuelles municipales incomplètes ne bloquent pas la rédaction.
+
+## V07 — révision critique
+Version de travail privilégiée : [rapport V07](rapport/rapport_V07.md). [Audit critique](docs/V07_audit_critique.md), décomposition du classement (`results/V07_decomposition_classement.csv` et détail), 12 figures. Reproduction : `python scripts/07_decomposition_classement.py` (option : chemin de l'extrait original), puis `node scripts/06_figures_V06.cjs` et `node scripts/07_figures_V07.cjs`. Le rendu Word/PDF et la relecture finale restent à effectuer. Aucune nouvelle collecte nécessaire au noyau du rapport.
