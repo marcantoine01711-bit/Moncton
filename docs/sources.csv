@@ -21,3 +21,4 @@ VILLE_BESOINS23,Ville de Moncton,Social Needs Assessment p.67,RMR policiere Monc
 SCHL_LOYER,Statistique Canada et SCHL,34-10-0133-01,RMR et subdivisions,2015-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301,import_a_executer
 SCHL_VAC6,Statistique Canada et SCHL,34-10-0127-01,RMR et parties de RMR,2015-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410012701,import_a_executer
 GNB_CRIME,Gouvernement du Nouveau-Brunswick,Tableau de bord criminalite,Services policiers,2020-2024 et 2026,annuelle et mensuelle,https://www.gnb.ca/fr/sujet/lois-securite/securite-communautaire/tableau-de-bord-sur-la-criminalite.html,export_a_verifier
+PIT25_COMM,Logement Infrastructures et Collectivites Canada,Everyone Counts 2025 resultats communautaires,Communautes NB,2025,ponctuelle,https://homelessnesslearninghub.ca/library/resources/everyone-counts-2025-community-enumeration-results/,transcrit
