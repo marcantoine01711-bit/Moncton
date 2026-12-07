@@ -1,0 +1,10 @@
+annee,territoire,indicateur,valeur,unite,source
+2020,Codiac,budget_police,32100000,CAD,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2026,Codiac,budget_police,61700000,CAD,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2023,Codiac,nouveaux_postes_policiers,5,postes,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2024,Codiac,nouveaux_postes_policiers,4,postes,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2025,Codiac,nouveaux_postes_policiers,17,postes,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2025,Codiac,nouveaux_postes_soutien,5,postes,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2026,Moncton,contribution_budget_Codiac,43500000,CAD,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2026,Dieppe,contribution_budget_Codiac,11600000,CAD,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
+2026,Riverview,contribution_budget_Codiac,6600000,CAD,https://www.moncton.ca/en/my-govt-work-public-safety/police-services
