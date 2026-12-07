@@ -11,3 +11,6 @@ HDC_HIFIS,Human Development Council,Tableau de bord itinérance,Communauté Monc
 PIT25,Logement Infrastructures et Collectivités Canada,Dénombrement 2025,Communauté Moncton,2025,ponctuelle,https://housing-infrastructure.canada.ca/homelessness-sans-abri/reports-rapports/everyone-counts-2025-tout-monde-compte-eng.html,resultats_locaux_a_obtenir
 APRC,Autorité policière régionale de Codiac,Sommaires policiers,Moncton Dieppe Riverview,historique_a_verifier,mensuelle,https://crpa-aprc.ca/police-activity-snapshot/,acces_bloque_a_verifier
 SCHL,SCHL,Marché locatif,Moncton,periode_a_verifier,annuelle,https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/rental-market,acquisition_a_faire
+GRC_2023,GRC Nouveau-Brunswick,Rapport annuel tableau 3,Codiac,2023,annuelle,https://www.rcmp.ca/en/nb/corporate-information/publications-and-manuals/new-brunswick-annual-report-2023,transcrit
+GRC_2024,GRC Nouveau-Brunswick,Rapport annuel tableau 3,Codiac,2024,annuelle,https://www.rcmp.ca/en/nb/corporate-information/publications-and-manuals/new-brunswick-annual-report-2024,transcrit
+GRC_2025,GRC Nouveau-Brunswick,Rapport annuel tableau 3,Codiac,2025,annuelle,https://www.rcmp.ca/en/nb/corporate-information/publications-and-manuals/new-brunswick-annual-report-2025,transcrit
