@@ -1,0 +1,69 @@
+code_duc,libelle_original,niveau,debut,fin,n_debut,n_fin,variation_n,variation_n_pct,taux_debut,taux_fin,variation_taux_pct
+401,"Total Drug violations",aggregate,2015,2025,208,373,165,79.33,176.28,231.71,31.44
+401,"Total Drug violations",aggregate,2019,2025,260,373,113,43.46,206.63,231.71,12.14
+401,"Total Drug violations",aggregate,2021,2025,331,373,42,12.69,252.31,231.71,-8.16
+401,"Total Drug violations",aggregate,2024,2025,320,373,53,16.56,205.59,231.71,12.70
+450,"Total Cannabis Act",distinct_law,2015,2025,,8,,,,4.97,
+450,"Total Cannabis Act",distinct_law,2019,2025,21,8,-13,-61.90,16.69,4.97,-70.22
+450,"Total Cannabis Act",distinct_law,2021,2025,29,8,-21,-72.41,22.11,4.97,-77.52
+450,"Total Cannabis Act",distinct_law,2024,2025,7,8,1,14.29,4.5,4.97,10.44
+3430,"Disturb the peace",individual,2015,2025,857,1064,207,24.15,726.31,660.96,-9.00
+3430,"Disturb the peace",individual,2019,2025,1751,1064,-687,-39.23,1391.6,660.96,-52.50
+3430,"Disturb the peace",individual,2021,2025,1579,1064,-515,-32.62,1203.6,660.96,-45.08
+3430,"Disturb the peace",individual,2024,2025,864,1064,200,23.15,555.11,660.96,19.07
+3490,"Trespass at night",individual,2015,2025,45,59,14,31.11,38.14,36.65,-3.91
+3490,"Trespass at night",individual,2019,2025,37,59,22,59.46,29.41,36.65,24.62
+3490,"Trespass at night",individual,2021,2025,73,59,-14,-19.18,55.64,36.65,-34.13
+3490,"Trespass at night",individual,2024,2025,59,59,0,0.00,37.91,36.65,-3.32
+310,"Total weapons violations",aggregate,2015,2025,49,139,90,183.67,41.53,86.35,107.92
+310,"Total weapons violations",aggregate,2019,2025,88,139,51,57.95,69.94,86.35,23.46
+310,"Total weapons violations",aggregate,2021,2025,52,139,87,167.31,39.64,86.35,117.84
+310,"Total weapons violations",aggregate,2024,2025,99,139,40,40.40,63.61,86.35,35.75
+330,"Total administration of justice violations",aggregate,2015,2025,539,859,320,59.37,456.8,533.61,16.81
+330,"Total administration of justice violations",aggregate,2019,2025,929,859,-70,-7.53,738.32,533.61,-27.73
+330,"Total administration of justice violations",aggregate,2021,2025,1240,859,-381,-30.73,945.19,533.61,-43.54
+330,"Total administration of justice violations",aggregate,2024,2025,969,859,-110,-11.35,622.57,533.61,-14.29
+3410,"Fail to comply with order",child_330,2015,2025,289,425,136,47.06,244.93,264.01,7.79
+3410,"Fail to comply with order",child_330,2019,2025,582,425,-157,-26.98,462.54,264.01,-42.92
+3410,"Fail to comply with order",child_330,2021,2025,598,425,-173,-28.93,455.83,264.01,-42.08
+3410,"Fail to comply with order",child_330,2024,2025,487,425,-62,-12.73,312.89,264.01,-15.62
+3520,"Breach of probation",child_330,2015,2025,223,230,7,3.14,188.99,142.88,-24.40
+3520,"Breach of probation",child_330,2019,2025,252,230,-22,-8.73,200.28,142.88,-28.66
+3520,"Breach of probation",child_330,2021,2025,160,230,70,43.75,121.96,142.88,17.15
+3520,"Breach of probation",child_330,2024,2025,203,230,27,13.30,130.42,142.88,9.55
+1625,"Criminal harassment",individual,2015,2025,96,171,75,78.13,81.36,106.23,30.57
+1625,"Criminal harassment",individual,2019,2025,86,171,85,98.84,68.35,106.23,55.42
+1625,"Criminal harassment",individual,2021,2025,112,171,59,52.68,85.37,106.23,24.43
+1625,"Criminal harassment",individual,2024,2025,133,171,38,28.57,85.45,106.23,24.32
+1626,"Indecent/Harassing communications",individual,2015,2025,65,244,179,275.38,55.09,151.57,175.13
+1626,"Indecent/Harassing communications",individual,2019,2025,125,244,119,95.20,99.34,151.57,52.58
+1626,"Indecent/Harassing communications",individual,2021,2025,208,244,36,17.31,158.55,151.57,-4.40
+1626,"Indecent/Harassing communications",individual,2024,2025,224,244,20,8.93,143.92,151.57,5.32
+3540,"Utter threats to property or animal",individual,2015,2025,39,59,20,51.28,33.05,36.65,10.89
+3540,"Utter threats to property or animal",individual,2019,2025,65,59,-6,-9.23,51.66,36.65,-29.06
+3540,"Utter threats to property or animal",individual,2021,2025,57,59,2,3.51,43.45,36.65,-15.65
+3540,"Utter threats to property or animal",individual,2024,2025,53,59,6,11.32,34.05,36.65,7.64
+4120,"Possession, cocaine",child_401,2015,2025,19,26,7,36.84,16.1,16.15,0.31
+4120,"Possession, cocaine",child_401,2019,2025,23,26,3,13.04,18.28,16.15,-11.65
+4120,"Possession, cocaine",child_401,2021,2025,10,26,16,160.00,7.62,16.15,111.94
+4120,"Possession, cocaine",child_401,2024,2025,32,26,-6,-18.75,20.56,16.15,-21.45
+4150,"Methamphetamines (crystal meth), possession",child_401,2015,2025,15,110,95,633.33,12.71,68.33,437.61
+4150,"Methamphetamines (crystal meth), possession",child_401,2019,2025,52,110,58,111.54,41.33,68.33,65.33
+4150,"Methamphetamines (crystal meth), possession",child_401,2021,2025,48,110,62,129.17,36.59,68.33,86.75
+4150,"Methamphetamines (crystal meth), possession",child_401,2024,2025,127,110,-17,-13.39,81.6,68.33,-16.26
+4170,"Opioid (other than heroin), possession",child_401,2015,2025,0,31,31,,0,19.26,
+4170,"Opioid (other than heroin), possession",child_401,2019,2025,2,31,29,1450.00,1.59,19.26,1111.32
+4170,"Opioid (other than heroin), possession",child_401,2021,2025,2,31,29,1450.00,1.52,19.26,1167.11
+4170,"Opioid (other than heroin), possession",child_401,2024,2025,21,31,10,47.62,13.49,19.26,42.77
+4220,"Cocaine, trafficking",child_401,2015,2025,18,42,24,133.33,15.26,26.09,70.97
+4220,"Cocaine, trafficking",child_401,2019,2025,26,42,16,61.54,20.66,26.09,26.28
+4220,"Cocaine, trafficking",child_401,2021,2025,51,42,-9,-17.65,38.87,26.09,-32.88
+4220,"Cocaine, trafficking",child_401,2024,2025,34,42,8,23.53,21.84,26.09,19.46
+4250,"Methamphetamines (crystal meth), trafficking",child_401,2015,2025,3,46,43,1433.33,2.54,28.58,1025.20
+4250,"Methamphetamines (crystal meth), trafficking",child_401,2019,2025,25,46,21,84.00,19.87,28.58,43.83
+4250,"Methamphetamines (crystal meth), trafficking",child_401,2021,2025,81,46,-35,-43.21,61.74,28.58,-53.71
+4250,"Methamphetamines (crystal meth), trafficking",child_401,2024,2025,34,46,12,35.29,21.84,28.58,30.86
+4270,"Opioid (other than heroin), trafficking",child_401,2015,2025,0,30,30,,0,18.64,
+4270,"Opioid (other than heroin), trafficking",child_401,2019,2025,0,30,30,,0,18.64,
+4270,"Opioid (other than heroin), trafficking",child_401,2021,2025,9,30,21,233.33,6.86,18.64,171.72
+4270,"Opioid (other than heroin), trafficking",child_401,2024,2025,12,30,18,150.00,7.71,18.64,141.76
