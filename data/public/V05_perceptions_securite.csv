@@ -1,0 +1,6 @@
+annee,indicateur,moncton_rmr_pct,nb_pct,provinces_canada_pct,reserve,source_id
+2014,tres_satisfait_securite,49,46,38,,SC_SAFE20
+2014,tres_en_securite_seul_nuit,57,63,52,,SC_SAFE20
+2014,desordre_social_probleme_modere_important,12,18,22,E_Moncton,SC_SAFE20
+2014,quartier_moins_criminalite_que_Canada,83,83,74,,SC_SAFE20
+2014,confiance_police,94,93,91,,SC_SAFE20
