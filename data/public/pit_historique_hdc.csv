@@ -1,0 +1,7 @@
+date_debut,date_fin,territoire,indicateur,valeur,unite,source_id,definition
+2021-04-28,2021-04-28,Communaute Moncton,personnes_recensees,215,personnes,HDC_PIT21,minimum_recense
+2021-04-28,2021-04-28,Communaute Moncton,questionnaires,108,questionnaires,HDC_PIT21,sondage
+2023-04-17,2023-04-18,Communaute Moncton,personnes_recensees,397,personnes,HDC_PIT23,itinerance_absolue_hors_corrections
+2023-04-17,2023-04-18,Communaute Moncton,questionnaires,337,questionnaires,HDC_PIT23,sondage
+2024-11-20,2024-11-20,Communaute Moncton,personnes_recensees,518,personnes,HDC_PIT24,definition_a_reconcilier
+2024-11-20,2024-11-20,Communaute Moncton,questionnaires,348,questionnaires,HDC_PIT24,sondage
