@@ -1,0 +1,177 @@
+code_duc,libelle,niveau,annee,affaires,part_total_pct,taux_100000_approx
+210,Introductions par effraction,direct,2015,742,12.4916,628.845
+211,Possession de biens volés,direct,2015,40,0.6734,33.9
+212,Trafic de biens volés,direct,2015,6,0.101,5.085
+220,Vols de véhicules,direct,2015,149,2.5084,126.2775
+230,Vols de plus de 5 000 $ hors véhicules,direct,2015,48,0.8081,40.68
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2015,2775,46.7172,2351.8125
+2160,Fraude,direct,2015,426,7.1717,361.035
+2165,Vol d'identité,direct,2015,3,0.0505,2.5425
+2166,Fraude à l'identité,direct,2015,26,0.4377,22.035
+250,Méfaits,direct,2015,1695,28.5354,1436.5125
+2110,Incendies criminels,direct,2015,30,0.5051,25.425
+2178,Modification du NIV,direct,2015,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2015,4,0.0673,3.39
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2015,3,0.0505,2.5425
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2015,1369,23.0471,1160.2275
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2015,593,9.9832,502.5675
+210,Introductions par effraction,direct,2016,699,14.2392,582.1749
+211,Possession de biens volés,direct,2016,34,0.6926,28.3175
+212,Trafic de biens volés,direct,2016,7,0.1426,5.8301
+220,Vols de véhicules,direct,2016,174,3.5445,144.9191
+230,Vols de plus de 5 000 $ hors véhicules,direct,2016,40,0.8148,33.3147
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2016,2092,42.6156,1742.3603
+2160,Fraude,direct,2016,412,8.3927,343.1417
+2165,Vol d'identité,direct,2016,1,0.0204,0.8329
+2166,Fraude à l'identité,direct,2016,52,1.0593,43.3091
+250,Méfaits,direct,2016,1363,27.7653,1135.1994
+2110,Incendies criminels,direct,2016,35,0.713,29.1504
+2178,Modification du NIV,direct,2016,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2016,5,0.1019,4.1643
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2016,4,0.0815,3.3315
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2016,759,15.4614,632.147
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2016,548,11.1632,456.4118
+210,Introductions par effraction,direct,2017,898,14.5661,739.1494
+211,Possession de biens volés,direct,2017,57,0.9246,46.9171
+212,Trafic de biens volés,direct,2017,3,0.0487,2.4693
+220,Vols de véhicules,direct,2017,262,4.2498,215.6538
+230,Vols de plus de 5 000 $ hors véhicules,direct,2017,52,0.8435,42.8015
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2017,2366,38.3779,1947.4694
+2160,Fraude,direct,2017,758,12.2952,623.9145
+2165,Vol d'identité,direct,2017,10,0.1622,8.2311
+2166,Fraude à l'identité,direct,2017,45,0.7299,37.0398
+250,Méfaits,direct,2017,1679,27.2344,1381.9954
+2110,Incendies criminels,direct,2017,34,0.5515,27.9856
+2178,Modification du NIV,direct,2017,1,0.0162,0.8231
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2017,13,0.2109,10.7004
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2017,2,0.0324,1.6462
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2017,964,15.6367,793.4744
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2017,520,8.4347,428.0152
+210,Introductions par effraction,direct,2018,907,12.5972,738.3408
+211,Possession de biens volés,direct,2018,89,1.2361,72.4502
+212,Trafic de biens volés,direct,2018,3,0.0417,2.4421
+220,Vols de véhicules,direct,2018,333,4.625,271.0777
+230,Vols de plus de 5 000 $ hors véhicules,direct,2018,43,0.5972,35.004
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2018,2643,36.7083,2151.5268
+2160,Fraude,direct,2018,1221,16.9583,993.9517
+2165,Vol d'identité,direct,2018,10,0.1389,8.1405
+2166,Fraude à l'identité,direct,2018,46,0.6389,37.4462
+250,Méfaits,direct,2018,1860,25.8333,1514.1278
+2110,Incendies criminels,direct,2018,44,0.6111,35.8181
+2178,Modification du NIV,direct,2018,1,0.0139,0.814
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2018,6,0.0833,4.8843
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2018,2,0.0278,1.6281
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2018,1024,14.2222,833.5844
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2018,601,8.3472,489.2424
+210,Introductions par effraction,direct,2019,931,12.1192,739.9111
+211,Possession de biens volés,direct,2019,117,1.523,92.9856
+212,Trafic de biens volés,direct,2019,9,0.1172,7.1527
+220,Vols de véhicules,direct,2019,372,4.8425,295.6465
+230,Vols de plus de 5 000 $ hors véhicules,direct,2019,61,0.7941,48.4797
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2019,2967,38.6228,2358.0196
+2160,Fraude,direct,2019,893,11.6246,709.7106
+2165,Vol d'identité,direct,2019,28,0.3645,22.253
+2166,Fraude à l'identité,direct,2019,71,0.9242,56.4272
+250,Méfaits,direct,2019,2194,28.5603,1743.6788
+2110,Incendies criminels,direct,2019,39,0.5077,30.9952
+2178,Modification du NIV,direct,2019,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2019,11,0.1432,8.7422
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2019,2,0.026,1.5895
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2019,1042,13.5642,828.1282
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2019,676,8.7998,537.2502
+210,Introductions par effraction,direct,2020,756,10.5764,587.8006
+211,Possession de biens volés,direct,2020,117,1.6368,90.9691
+212,Trafic de biens volés,direct,2020,4,0.056,3.1101
+220,Vols de véhicules,direct,2020,366,5.1203,284.5701
+230,Vols de plus de 5 000 $ hors véhicules,direct,2020,52,0.7275,40.4307
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2020,2333,32.6385,1813.9401
+2160,Fraude,direct,2020,956,13.3744,743.3034
+2165,Vol d'identité,direct,2020,199,2.784,154.7253
+2166,Fraude à l'identité,direct,2020,66,0.9233,51.3159
+250,Méfaits,direct,2020,2267,31.7152,1762.6242
+2110,Incendies criminels,direct,2020,32,0.4477,24.8804
+2178,Modification du NIV,direct,2020,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2020,8,0.1119,6.2201
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2020,0,0,0
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2020,799,11.178,621.2337
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2020,533,7.4566,414.415
+210,Introductions par effraction,direct,2021,1083,13.2493,825.5205
+211,Possession de biens volés,direct,2021,130,1.5904,99.093
+212,Trafic de biens volés,direct,2021,6,0.0734,4.5735
+220,Vols de véhicules,direct,2021,422,5.1627,321.671
+230,Vols de plus de 5 000 $ hors véhicules,direct,2021,97,1.1867,73.9386
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2021,2809,34.3651,2141.17
+2160,Fraude,direct,2021,908,11.1084,692.1262
+2165,Vol d'identité,direct,2021,112,1.3702,85.3724
+2166,Fraude à l'identité,direct,2021,89,1.0888,67.8406
+250,Méfaits,direct,2021,2494,30.5114,1901.0602
+2110,Incendies criminels,direct,2021,24,0.2936,18.2941
+2178,Modification du NIV,direct,2021,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2021,12,0.1468,9.147
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2021,11,0.1346,8.3848
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2021,772,9.4446,588.4597
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2021,784,9.5914,597.6067
+210,Introductions par effraction,direct,2022,924,12.0737,676.68
+211,Possession de biens volés,direct,2022,155,2.0253,113.5123
+212,Trafic de biens volés,direct,2022,1,0.0131,0.7323
+220,Vols de véhicules,direct,2022,471,6.1544,344.931
+230,Vols de plus de 5 000 $ hors véhicules,direct,2022,106,1.3851,77.6278
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2022,3268,42.7022,2393.2794
+2160,Fraude,direct,2022,730,9.5387,534.6065
+2165,Vol d'identité,direct,2022,74,0.9669,54.193
+2166,Fraude à l'identité,direct,2022,91,1.1891,66.6427
+250,Méfaits,direct,2022,1799,23.5071,1317.4754
+2110,Incendies criminels,direct,2022,34,0.4443,24.8995
+2178,Modification du NIV,direct,2022,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2022,27,0.3528,19.7731
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2022,6,0.0784,4.394
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2022,879,11.4857,643.7248
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2022,874,11.4204,640.0631
+210,Introductions par effraction,direct,2023,989,12.6519,682.9211
+211,Possession de biens volés,direct,2023,171,2.1875,118.0784
+212,Trafic de biens volés,direct,2023,9,0.1151,6.2147
+220,Vols de véhicules,direct,2023,519,6.6394,358.3782
+230,Vols de plus de 5 000 $ hors véhicules,direct,2023,85,1.0874,58.6939
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2023,3434,43.9299,2371.2348
+2160,Fraude,direct,2023,772,9.8759,533.079
+2165,Vol d'identité,direct,2023,34,0.4349,23.4776
+2166,Fraude à l'identité,direct,2023,112,1.4328,77.3379
+250,Méfaits,direct,2023,1644,21.0311,1135.2097
+2110,Incendies criminels,direct,2023,48,0.614,33.1448
+2178,Modification du NIV,direct,2023,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2023,27,0.3454,18.644
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2023,6,0.0768,4.1431
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2023,1094,13.9951,755.4254
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2023,863,11.04,595.916
+210,Introductions par effraction,direct,2024,991,13.7011,636.7007
+211,Possession de biens volés,direct,2024,182,2.5162,116.9319
+212,Trafic de biens volés,direct,2024,6,0.083,3.8549
+220,Vols de véhicules,direct,2024,473,6.5395,303.8945
+230,Vols de plus de 5 000 $ hors véhicules,direct,2024,66,0.9125,42.4039
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2024,2942,40.6747,1890.1852
+2160,Fraude,direct,2024,904,12.4983,580.8047
+2165,Vol d'identité,direct,2024,68,0.9401,43.6888
+2166,Fraude à l'identité,direct,2024,116,1.6038,74.528
+250,Méfaits,direct,2024,1461,20.1991,938.6678
+2110,Incendies criminels,direct,2024,24,0.3318,15.4196
+2178,Modification du NIV,direct,2024,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2024,15,0.2074,9.6372
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2024,8,0.1106,5.1399
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2024,1029,14.2265,661.1151
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2024,736,10.1756,472.8675
+210,Introductions par effraction,direct,2025,958,12.2522,595.1129
+211,Possession de biens volés,direct,2025,250,3.1973,155.3009
+212,Trafic de biens volés,direct,2025,4,0.0512,2.4848
+220,Vols de véhicules,direct,2025,548,7.0086,340.4195
+230,Vols de plus de 5 000 $ hors véhicules,direct,2025,80,1.0231,49.6963
+240,Vols de 5 000 $ ou moins hors véhicules,direct,2025,3259,41.6805,2024.5021
+2160,Fraude,direct,2025,1038,13.2754,644.8092
+2165,Vol d'identité,direct,2025,54,0.6906,33.545
+2166,Fraude à l'identité,direct,2025,152,1.944,94.4229
+250,Méfaits,direct,2025,1395,17.8412,866.5789
+2110,Incendies criminels,direct,2025,81,1.0359,50.3175
+2178,Modification du NIV,direct,2025,0,0,0
+2132,Vols de plus de 5 000 $ dans un véhicule,imbrique,2025,27,0.3453,16.7725
+2133,Vols à l'étalage de plus de 5 000 $,imbrique,2025,12,0.1535,7.4544
+2142,Vols de 5 000 $ ou moins dans un véhicule,imbrique,2025,1364,17.4447,847.3215
+2143,Vols à l'étalage de 5 000 $ ou moins,imbrique,2025,818,10.4617,508.1444
