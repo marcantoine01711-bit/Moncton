@@ -1,0 +1,13 @@
+source_id,organisme,contenu,territoire,periode,frequence,url,statut
+DUC_POL,Statistique Canada,35-10-0178-01,Services policiers Atlantique,1998-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510017801,source_confirmee_import_a_executer
+DUC_RMR,Statistique Canada,35-10-0177-01,RMR policières,1998-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510017701,import_a_executer
+IGC_POL,Statistique Canada,35-10-0186-01,Services policiers Atlantique,1998-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510018601,source_confirmee_import_a_executer
+IGC_RMR,Statistique Canada,35-10-0026-01,RMR policières,1998-2025,annuelle,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601,source_confirmee_import_a_executer
+SC_2025,Statistique Canada,Tableau 4 du Quotidien,RMR policières,2025,annuelle,https://www150.statcan.gc.ca/n1/daily-quotidien/260722/t004a-fra.htm,transcrit
+VILLE_SOC,Ville de Moncton,Appels communautaires et dénombrement,Moncton,2022-2025,annuelle,https://www.moncton.ca/en/my-govt-work/social-issues,transcrit_partiellement
+VILLE_SEC,Ville de Moncton,IGC et sécurité publique,Moncton et RMR,2015-2025,annuelle,https://www.moncton.ca/en/my-govt-work/public-safety,transcrit_partiellement
+HDC_PIT24,Human Development Council,Dénombrement ponctuel,Communauté Moncton,2024,ponctuelle,https://sjhdc.ca/wp-content/uploads/2025/06/pit-24-moncton.pdf,transcrit
+HDC_HIFIS,Human Development Council,Tableau de bord itinérance,Communauté Moncton,historique_a_verifier,mensuelle,https://sjhdc.ca/nb-data-portal/,export_a_obtenir
+PIT25,Logement Infrastructures et Collectivités Canada,Dénombrement 2025,Communauté Moncton,2025,ponctuelle,https://housing-infrastructure.canada.ca/homelessness-sans-abri/reports-rapports/everyone-counts-2025-tout-monde-compte-eng.html,resultats_locaux_a_obtenir
+APRC,Autorité policière régionale de Codiac,Sommaires policiers,Moncton Dieppe Riverview,historique_a_verifier,mensuelle,https://crpa-aprc.ca/police-activity-snapshot/,acces_bloque_a_verifier
+SCHL,SCHL,Marché locatif,Moncton,periode_a_verifier,annuelle,https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/rental-market,acquisition_a_faire
