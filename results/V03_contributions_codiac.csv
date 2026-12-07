@@ -3,8 +3,8 @@ debut,fin,code_duc,libelle,niveau,n_debut,n_fin,variation_n,variation_pct,contri
 2015,2025,211,Possession de biens volés,direct,40,250,210,525,11.1762
 2015,2025,212,Trafic de biens volés,direct,6,4,-2,-33.3333,-0.1064
 2015,2025,220,Vols de véhicules,direct,149,548,399,267.7852,21.2347
-2015,2025,230,Vols de plus de 5 000 $ hors véhicules,direct,48,80,32,66.6667,1.703
-2015,2025,240,Vols de 5 000 $ ou moins hors véhicules,direct,2775,3259,484,17.4414,25.7584
+2015,2025,230,Vols de plus de 5 000 $ hors vol de véhicule,direct,48,80,32,66.6667,1.703
+2015,2025,240,Vols de 5 000 $ ou moins hors vol de véhicule,direct,2775,3259,484,17.4414,25.7584
 2015,2025,2160,Fraude,direct,426,1038,612,143.662,32.5705
 2015,2025,2165,Vol d'identité,direct,3,54,51,1700,2.7142
 2015,2025,2166,Fraude à l'identité,direct,26,152,126,484.6154,6.7057
@@ -19,8 +19,8 @@ debut,fin,code_duc,libelle,niveau,n_debut,n_fin,variation_n,variation_pct,contri
 2019,2025,211,Possession de biens volés,direct,117,250,133,113.6752,97.0803
 2019,2025,212,Trafic de biens volés,direct,9,4,-5,-55.5556,-3.6496
 2019,2025,220,Vols de véhicules,direct,372,548,176,47.3118,128.4672
-2019,2025,230,Vols de plus de 5 000 $ hors véhicules,direct,61,80,19,31.1475,13.8686
-2019,2025,240,Vols de 5 000 $ ou moins hors véhicules,direct,2967,3259,292,9.8416,213.1387
+2019,2025,230,Vols de plus de 5 000 $ hors vol de véhicule,direct,61,80,19,31.1475,13.8686
+2019,2025,240,Vols de 5 000 $ ou moins hors vol de véhicule,direct,2967,3259,292,9.8416,213.1387
 2019,2025,2160,Fraude,direct,893,1038,145,16.2374,105.8394
 2019,2025,2165,Vol d'identité,direct,28,54,26,92.8571,18.9781
 2019,2025,2166,Fraude à l'identité,direct,71,152,81,114.0845,59.1241
@@ -35,8 +35,8 @@ debut,fin,code_duc,libelle,niveau,n_debut,n_fin,variation_n,variation_pct,contri
 2021,2025,211,Possession de biens volés,direct,130,250,120,92.3077,-33.8028
 2021,2025,212,Trafic de biens volés,direct,6,4,-2,-33.3333,0.5634
 2021,2025,220,Vols de véhicules,direct,422,548,126,29.8578,-35.493
-2021,2025,230,Vols de plus de 5 000 $ hors véhicules,direct,97,80,-17,-17.5258,4.7887
-2021,2025,240,Vols de 5 000 $ ou moins hors véhicules,direct,2809,3259,450,16.0199,-126.7606
+2021,2025,230,Vols de plus de 5 000 $ hors vol de véhicule,direct,97,80,-17,-17.5258,4.7887
+2021,2025,240,Vols de 5 000 $ ou moins hors vol de véhicule,direct,2809,3259,450,16.0199,-126.7606
 2021,2025,2160,Fraude,direct,908,1038,130,14.3172,-36.6197
 2021,2025,2165,Vol d'identité,direct,112,54,-58,-51.7857,16.338
 2021,2025,2166,Fraude à l'identité,direct,89,152,63,70.7865,-17.7465
@@ -51,8 +51,8 @@ debut,fin,code_duc,libelle,niveau,n_debut,n_fin,variation_n,variation_pct,contri
 2024,2025,211,Possession de biens volés,direct,182,250,68,37.3626,11.6041
 2024,2025,212,Trafic de biens volés,direct,6,4,-2,-33.3333,-0.3413
 2024,2025,220,Vols de véhicules,direct,473,548,75,15.8562,12.7986
-2024,2025,230,Vols de plus de 5 000 $ hors véhicules,direct,66,80,14,21.2121,2.3891
-2024,2025,240,Vols de 5 000 $ ou moins hors véhicules,direct,2942,3259,317,10.775,54.0956
+2024,2025,230,Vols de plus de 5 000 $ hors vol de véhicule,direct,66,80,14,21.2121,2.3891
+2024,2025,240,Vols de 5 000 $ ou moins hors vol de véhicule,direct,2942,3259,317,10.775,54.0956
 2024,2025,2160,Fraude,direct,904,1038,134,14.823,22.8669
 2024,2025,2165,Vol d'identité,direct,68,54,-14,-20.5882,-2.3891
 2024,2025,2166,Fraude à l'identité,direct,116,152,36,31.0345,6.1433
