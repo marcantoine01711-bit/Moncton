@@ -1,0 +1,9 @@
+mois,indicateur,dieppe,moncton,riverview,total_codiac,niveau,source_id,statut
+2024-12,crimes_biens,62,340,26,428,aggregate,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,crimes_personnes,23,153,15,191,aggregate,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,introduction_effraction,7,45,3,55,child_biens,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,fraude,10,26,5,41,child_biens,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,mefaits,7,83,6,96,child_biens,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,vol_5000_ou_moins,27,138,6,171,child_biens,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,vol_vehicule,6,30,6,42,child_biens,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
+2024-12,total_evenements,434,2599,171,3204,total,APRC_DEC24,texte_bilingue_concordant_image_inaccessible
