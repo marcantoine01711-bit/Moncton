@@ -48,3 +48,6 @@ Voir [le portrait préliminaire](rapport/portrait_preliminaire_V03.md), [la mét
 
 ## V07 — révision critique
 Version de travail privilégiée : [rapport V07](rapport/rapport_V07.md). [Audit critique](docs/V07_audit_critique.md), décomposition du classement (`results/V07_decomposition_classement.csv` et détail), 12 figures. Reproduction : `python scripts/07_decomposition_classement.py` (option : chemin de l'extrait original), puis `node scripts/06_figures_V06.cjs` et `node scripts/07_figures_V07.cjs`. Le rendu Word/PDF et la relecture finale restent à effectuer. Aucune nouvelle collecte nécessaire au noyau du rapport.
+
+## V08 — diagnostic et propositions de collaboration (8 décembre 2026)
+Version de travail privilégiée : [rapport V08](rapport/rapport_V08.md). Le diagnostic V07 et ses 12 figures sont conservés sans modification. Six recommandations fondées sur les résultats, cinq projets d'analyse envisagés et [matrice de 12 besoins de données](docs/V08_matrice_donnees.csv). [Note de proposition de collaboration](rapport/proposition_collaboration_V08.md) destinée aux partenaires pressentis. Les annonces locales de 2026 ont été vérifiées dans les communications officielles disponibles; aucun accord, financement, accès non public ni évaluation causale n'est acquis. La V08 existe en Markdown/CSV; les versions Word et PDF de V07 restent distinctes.
