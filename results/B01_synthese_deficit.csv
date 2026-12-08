@@ -1,0 +1,11 @@
+indicateur,menages,part_pct,base
+"tres_faible","470","14.5062","somme_cellules_3240"
+"faible","2455","75.7716","somme_cellules_3240"
+"modere","315","9.7222","somme_cellules_3240"
+"median","0","0.0000","somme_cellules_3240"
+"eleve","0","0.0000","somme_cellules_3240"
+"tres_faible_et_faible","2925","90.2778","somme_cellules_3240"
+"une_personne","2115","65.2778","somme_cellules_3240"
+"total_cellules","3240","100","somme_cellules_3240"
+"somme_totaux_colonnes_publies","3245","","source_3245"
+"ecart_totaux","5","","non_reconcilie"
