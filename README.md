@@ -51,3 +51,6 @@ Version de travail privilégiée : [rapport V07](rapport/rapport_V07.md). [Audit
 
 ## V08 — diagnostic et propositions de collaboration (8 décembre 2026)
 Version de travail privilégiée : [rapport V08](rapport/rapport_V08.md). Le diagnostic V07 et ses 12 figures sont conservés sans modification. Six recommandations fondées sur les résultats, cinq projets d'analyse envisagés et [matrice de 12 besoins de données](docs/V08_matrice_donnees.csv). [Note de proposition de collaboration](rapport/proposition_collaboration_V08.md) destinée aux partenaires pressentis. Les annonces locales de 2026 ont été vérifiées dans les communications officielles disponibles; aucun accord, financement, accès non public ni évaluation causale n'est acquis. La V08 existe en Markdown/CSV; les versions Word et PDF de V07 restent distinctes.
+
+## Chantier B01 — logement et itinérance (8 décembre 2026)
+[Note exploratoire B01](rapport/B01_logement_itinerance.md), [sources](docs/B01_sources.csv), données `data/public/B01_*` et résultats `results/B01_*`. Transcriptions du rapport municipal et PiT vérifiées sur images, agrégations calculées. Écart de 5 ménages dans le tableau municipal conservé; capacité des refuges municipale et CHR 2025–26 non acquis. Aucun changement au rapport V08.
