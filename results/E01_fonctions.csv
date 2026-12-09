@@ -1,0 +1,13 @@
+fonction_principale,n_prestations
+"orientation","2"
+"prevention","3"
+"urgence","4"
+"sante_repit","3"
+"transition","3"
+"logement_soutien","8"
+"reduction_mefaits","3"
+"alimentation","6"
+"crise","1"
+"sante_mentale","2"
+"urgence_specialisee","1"
+"logement_abordable","1"
