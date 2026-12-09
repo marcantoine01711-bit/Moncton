@@ -54,3 +54,6 @@ Version de travail privilégiée : [rapport V08](rapport/rapport_V08.md). Le dia
 
 ## Chantier B01 — logement et itinérance (8 décembre 2026)
 [Note exploratoire B01](rapport/B01_logement_itinerance.md), [sources](docs/B01_sources.csv), données `data/public/B01_*` et résultats `results/B01_*`. Transcriptions du rapport municipal et PiT vérifiées sur images, agrégations calculées. Écart de 5 ménages dans le tableau municipal conservé; capacité des refuges municipale et CHR 2025–26 non acquis. Aucun changement au rapport V08.
+
+## Chantier E01 — offre de services (9 décembre 2026)
+[Note E01](rapport/E01_offre_services.md) : 37 prestations, 16 organismes, 16 mesures documentées, [matrice de concordance](docs/E01_concordance_besoins.csv). Inventaire initial non exhaustif; pas de capacité totale ni de couverture calculée. Rapport V08 inchangé.
