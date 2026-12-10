@@ -57,3 +57,6 @@ Version de travail privilégiée : [rapport V08](rapport/rapport_V08.md). Le dia
 
 ## Chantier E01 — offre de services (9 décembre 2026)
 [Note E01](rapport/E01_offre_services.md) : 37 prestations, 16 organismes, 16 mesures documentées, [matrice de concordance](docs/E01_concordance_besoins.csv). Inventaire initial non exhaustif; pas de capacité totale ni de couverture calculée. Rapport V08 inchangé.
+
+## Chantier E02 — activité des organismes (10 décembre 2026)
+[Note E02](rapport/E02_activite_reseau.md), 36 observations d'activité, 23 valeurs provinciales 211 provisoires, 14 sources et contrôle des incohérences. Rapport V08 et inventaire E01 conservés. Rapports Harvest House/YMCA et sécurité alimentaire non extraits; aucun accès non public.
