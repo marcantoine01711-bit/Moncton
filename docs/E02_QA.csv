@@ -1,0 +1,10 @@
+controle,valeur_calculee,valeur_reference,statut
+"sexe","257","257","concordant"
+"eviction","257","257","concordant"
+"relocation","257","257","concordant"
+"liste","257","257","concordant"
+"intensite","257","257","concordant"
+"age_pct","100","100","concordant"
+"rt_restant","31","32","ecart_documente"
+"211_total_texte","31783","31783","concordant"
+"211_total_tableau_vs_texte","28783","31783","ecart_documente"
